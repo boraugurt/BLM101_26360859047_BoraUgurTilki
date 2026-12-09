@@ -10,7 +10,7 @@
 - Ders: BLM101 - Bilgisayar Mühendisliğine Giriş
 
 ## 2. Projenin Amacı
-Projede sekiz farklı özelliğin bit maskeleme işlemleriyle açılıp kapanma mekanizması yazıldı ve bütün bit kombinasyonları test edildi. Bu özelliklerin durumları tek bir 8 bitlik tam sayı içerisinde saklandı. AND, OR, XOR, NOT ve sola kaydırma işlemleri kullanılarak diğer bitlerin değerleri değiştirilmeden istenilen bit üzerinde işlem yapılması sağlandı. Böylece teorik olarak öğrenilen bit maskeleme tekniğinin Python programlama dilinde nasıl uygulanabileceği gösterildi.
+Projede sekiz farklı özelliğin bit maskeleme işlemleriyle açılıp kapanma mekanizması yazıldı ve bütün bit kombinasyonları test edildi. Sekiz özelliğin açık veya kapalı olma durumunu tek bir tam sayının en düşük sekiz bitinde sakladık. AND, OR, XOR, NOT ve sola kaydırma işlemleri kullanılarak diğer bitlerin değerleri değiştirilmeden istenilen bit üzerinde işlem yapılması sağlandı. Böylece teorik olarak öğrenilen bit maskeleme tekniğinin Python programlama dilinde nasıl uygulanabileceği gösterildi.
 
 ## 3. Kurulum ve Çalıştırma
 
@@ -26,7 +26,7 @@ python src/proje.py
 ```
 
 ## 4. Projenin Mimarisi ve Çalışma Mantığı
-Başlangıçta bit değerimiz 0 olarak kabul edildi."ozellik" listesinde 8 farklı özellik 0'dan 7'ye kadar sayılarla gösterildi.Kodun okunabilirliğini arttırmak amaçlı fonksiyonlar halinde yazıldı."while True" ile sonsuz döngüye sokulmasının sebebi ise kullanıcının çıkış yapmak dışındaki herhangi bir durumda kodun devam etmesi.Kullanıcının seçimlerine göre ilgili fonksiyonlar çalıştırıldı.Kullanıcı 5'i seçtiğinde ise "break" ile program sonlandırıldı.
+Başlangıçta bit = 0 ile tüm özellikleri kapalı kabul ettik. ozellik listesinde sekiz özelliği 0’dan 7’ye kadar numaralandırdık. Her menü seçeneği için ilgili fonksiyonu çağırdık. while True döngüsüyle her işlemden sonra menüyü yeniden gösterdik. Kullanıcı 5’i seçtiğinde break ile döngüden çıktık.
 
 ## 5. Fonksiyonlar ve Görevleri
 
